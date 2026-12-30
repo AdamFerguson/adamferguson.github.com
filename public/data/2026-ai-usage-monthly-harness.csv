@@ -1,0 +1,22 @@
+month,harness,machine,main_sessions,subagent_sessions,total_sessions,recorded_output_tokens
+2026-08,Claude Code,mac-mini,2,0,2,487
+2026-08,Claude Code,pop-os,2,0,2,3417576
+2026-08,Hermes,mac-mini,3,0,3,145214
+2026-08,Pi,mac-mini,1,0,1,394
+2026-08,Pi,pop-os,31,13,44,5807092
+2026-09,Claude Code,mac-mini,1,0,1,3937
+2026-09,Claude Code,pop-os,2,0,2,311762
+2026-09,Hermes,mac-mini,12,11,23,1193118
+2026-09,Pi,mac-mini,1,0,1,0
+2026-09,Pi,pop-os,29,62,91,5718633
+2026-10,Claude Code,pop-os,4,0,4,2215712
+2026-10,Hermes,mac-mini,17,0,17,883198
+2026-10,Pi,pop-os,19,119,138,7836457
+2026-11,Claude Code,pop-os,8,0,8,4599864
+2026-11,Hermes,mac-mini,46,0,46,1778771
+2026-11,Pi,pop-os,6,31,37,2287514
+2026-12,Claude Code,pop-os,10,0,10,2518372
+2026-12,Hermes,mac-mini,154,9,163,3929422
+2026-12,Hermes,pop-os,2,0,2,539504
+2026-12,Pi,mac-mini,1,0,1,10652
+2026-12,Pi,pop-os,28,25,53,3657329

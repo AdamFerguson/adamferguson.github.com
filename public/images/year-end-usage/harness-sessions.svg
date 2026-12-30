@@ -1,0 +1,50 @@
+<svg viewBox="0 0 780 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Main sessions in surviving transcripts" style="width:100%;height:auto;font-family:inherit">
+<title>Main sessions in surviving transcripts</title><desc>August–December 2026 · incomplete coverage · subagent sessions excluded</desc>
+<style>.ct{fill:var(--text,#24292f);font-size:12px}.cm{fill:var(--text-muted,#59636e);font-size:11px}.cg{stroke:var(--border,#d0d7de);stroke-width:1}.cb{fill:var(--surface,#fff)}.ctitle{fill:var(--text,#24292f);font-size:16px;font-weight:600}</style>
+<text x="20" y="25" class="ctitle">Main sessions in surviving transcripts</text>
+<text x="20" y="45" class="cm">August–December 2026 · incomplete coverage · subagent sessions excluded</text>
+<line x1="58" y1="238.0" x2="758" y2="238.0" class="cg"/>
+<text x="49" y="242.0" text-anchor="end" class="cm">0</text>
+<line x1="58" y1="204.0" x2="758" y2="204.0" class="cg"/>
+<text x="49" y="208.0" text-anchor="end" class="cm">40</text>
+<line x1="58" y1="170.0" x2="758" y2="170.0" class="cg"/>
+<text x="49" y="174.0" text-anchor="end" class="cm">80</text>
+<line x1="58" y1="136.0" x2="758" y2="136.0" class="cg"/>
+<text x="49" y="140.0" text-anchor="end" class="cm">120</text>
+<line x1="58" y1="102.0" x2="758" y2="102.0" class="cg"/>
+<text x="49" y="106.0" text-anchor="end" class="cm">160</text>
+<line x1="58" y1="68.0" x2="758" y2="68.0" class="cg"/>
+<text x="49" y="72.0" text-anchor="end" class="cm">200</text>
+<text x="18" y="58" class="cm">sessions</text>
+<rect x="92.0" y="234.6" width="72.0" height="3.4" fill="#c65d21" rx="2"><title>Claude Code: 4.00 sessions</title></rect>
+<rect x="92.0" y="207.4" width="72.0" height="27.2" fill="#2a7f7f" rx="2"><title>Pi: 32.00 sessions</title></rect>
+<rect x="92.0" y="204.8" width="72.0" height="2.5" fill="#6b5ca5" rx="2"><title>Hermes: 3.00 sessions</title></rect>
+<text x="128.0" y="197.8" text-anchor="middle" class="ct">39</text>
+<text x="128.0" y="258" text-anchor="middle" class="ct">Aug</text>
+<rect x="232.0" y="235.4" width="72.0" height="2.5" fill="#c65d21" rx="2"><title>Claude Code: 3.00 sessions</title></rect>
+<rect x="232.0" y="209.9" width="72.0" height="25.5" fill="#2a7f7f" rx="2"><title>Pi: 30.00 sessions</title></rect>
+<rect x="232.0" y="199.8" width="72.0" height="10.2" fill="#6b5ca5" rx="2"><title>Hermes: 12.00 sessions</title></rect>
+<text x="268.0" y="192.8" text-anchor="middle" class="ct">45</text>
+<text x="268.0" y="258" text-anchor="middle" class="ct">Sep</text>
+<rect x="372.0" y="234.6" width="72.0" height="3.4" fill="#c65d21" rx="2"><title>Claude Code: 4.00 sessions</title></rect>
+<rect x="372.0" y="218.4" width="72.0" height="16.1" fill="#2a7f7f" rx="2"><title>Pi: 19.00 sessions</title></rect>
+<rect x="372.0" y="204.0" width="72.0" height="14.4" fill="#6b5ca5" rx="2"><title>Hermes: 17.00 sessions</title></rect>
+<text x="408.0" y="197.0" text-anchor="middle" class="ct">40</text>
+<text x="408.0" y="258" text-anchor="middle" class="ct">Oct</text>
+<rect x="512.0" y="231.2" width="72.0" height="6.8" fill="#c65d21" rx="2"><title>Claude Code: 8.00 sessions</title></rect>
+<rect x="512.0" y="226.1" width="72.0" height="5.1" fill="#2a7f7f" rx="2"><title>Pi: 6.00 sessions</title></rect>
+<rect x="512.0" y="187.0" width="72.0" height="39.1" fill="#6b5ca5" rx="2"><title>Hermes: 46.00 sessions</title></rect>
+<text x="548.0" y="180.0" text-anchor="middle" class="ct">60</text>
+<text x="548.0" y="258" text-anchor="middle" class="ct">Nov</text>
+<rect x="652.0" y="229.5" width="72.0" height="8.5" fill="#c65d21" rx="2"><title>Claude Code: 10.00 sessions</title></rect>
+<rect x="652.0" y="204.8" width="72.0" height="24.6" fill="#2a7f7f" rx="2"><title>Pi: 29.00 sessions</title></rect>
+<rect x="652.0" y="72.2" width="72.0" height="132.6" fill="#6b5ca5" rx="2"><title>Hermes: 156.00 sessions</title></rect>
+<text x="688.0" y="65.2" text-anchor="middle" class="ct">195</text>
+<text x="688.0" y="258" text-anchor="middle" class="ct">Dec</text>
+<rect x="35" y="282" width="12" height="12" fill="#c65d21" rx="2"/>
+<text x="53" y="292" class="cm">Claude Code</text>
+<rect x="280" y="282" width="12" height="12" fill="#2a7f7f" rx="2"/>
+<text x="298" y="292" class="cm">Pi</text>
+<rect x="525" y="282" width="12" height="12" fill="#6b5ca5" rx="2"/>
+<text x="543" y="292" class="cm">Hermes</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg viewBox="0 0 780 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Recorded output tokens in surviving transcripts" style="width:100%;height:auto;font-family:inherit">
+<title>Recorded output tokens in surviving transcripts</title><desc>Millions of output tokens · incomplete coverage · input and cache tokens excluded</desc>
+<style>.ct{fill:var(--text,#24292f);font-size:12px}.cm{fill:var(--text-muted,#59636e);font-size:11px}.cg{stroke:var(--border,#d0d7de);stroke-width:1}.cb{fill:var(--surface,#fff)}.ctitle{fill:var(--text,#24292f);font-size:16px;font-weight:600}</style>
+<text x="20" y="25" class="ctitle">Recorded output tokens in surviving transcripts</text>
+<text x="20" y="45" class="cm">Millions of output tokens · incomplete coverage · input and cache tokens excluded</text>
+<line x1="58" y1="238.0" x2="758" y2="238.0" class="cg"/>
+<text x="49" y="242.0" text-anchor="end" class="cm">0</text>
+<line x1="58" y1="204.0" x2="758" y2="204.0" class="cg"/>
+<text x="49" y="208.0" text-anchor="end" class="cm">2</text>
+<line x1="58" y1="170.0" x2="758" y2="170.0" class="cg"/>
+<text x="49" y="174.0" text-anchor="end" class="cm">5</text>
+<line x1="58" y1="136.0" x2="758" y2="136.0" class="cg"/>
+<text x="49" y="140.0" text-anchor="end" class="cm">7</text>
+<line x1="58" y1="102.0" x2="758" y2="102.0" class="cg"/>
+<text x="49" y="106.0" text-anchor="end" class="cm">10</text>
+<line x1="58" y1="68.0" x2="758" y2="68.0" class="cg"/>
+<text x="49" y="72.0" text-anchor="end" class="cm">12</text>
+<text x="18" y="58" class="cm">million output tokens</text>
+<rect x="92.0" y="189.6" width="72.0" height="48.4" fill="#8a4b9b" rx="2"><title>Claude: 3.42 million output tokens</title></rect>
+<rect x="92.0" y="107.3" width="72.0" height="82.2" fill="#2a7f7f" rx="2"><title>Qwen: 5.81 million output tokens</title></rect>
+<rect x="92.0" y="104.4" width="72.0" height="2.9" fill="#7a8691" rx="2"><title>Other: 0.21 million output tokens</title></rect>
+<text x="128.0" y="97.4" text-anchor="middle" class="ct">9.4M</text>
+<text x="128.0" y="258" text-anchor="middle" class="ct">Aug</text>
+<rect x="232.0" y="208.7" width="72.0" height="29.3" fill="#c65d21" rx="2"><title>DeepSeek: 2.06 million output tokens</title></rect>
+<rect x="232.0" y="204.3" width="72.0" height="4.5" fill="#8a4b9b" rx="2"><title>Claude: 0.32 million output tokens</title></rect>
+<rect x="232.0" y="129.8" width="72.0" height="74.4" fill="#2a7f7f" rx="2"><title>Qwen: 5.25 million output tokens</title></rect>
+<rect x="232.0" y="129.8" width="72.0" height="0.0" fill="#7a8691" rx="2"><title>Other: 0.00 million output tokens</title></rect>
+<text x="268.0" y="122.8" text-anchor="middle" class="ct">7.6M</text>
+<text x="268.0" y="258" text-anchor="middle" class="ct">Sep</text>
+<rect x="372.0" y="115.8" width="72.0" height="122.2" fill="#c65d21" rx="2"><title>DeepSeek: 8.62 million output tokens</title></rect>
+<rect x="372.0" y="84.4" width="72.0" height="31.4" fill="#8a4b9b" rx="2"><title>Claude: 2.22 million output tokens</title></rect>
+<rect x="372.0" y="79.7" width="72.0" height="4.7" fill="#7a8691" rx="2"><title>Other: 0.33 million output tokens</title></rect>
+<text x="408.0" y="72.7" text-anchor="middle" class="ct">11.2M</text>
+<text x="408.0" y="258" text-anchor="middle" class="ct">Oct</text>
+<rect x="512.0" y="183.5" width="72.0" height="54.5" fill="#c65d21" rx="2"><title>DeepSeek: 3.84 million output tokens</title></rect>
+<rect x="512.0" y="118.4" width="72.0" height="65.2" fill="#8a4b9b" rx="2"><title>Claude: 4.60 million output tokens</title></rect>
+<rect x="512.0" y="110.9" width="72.0" height="7.4" fill="#3568b8" rx="2"><title>Inkling: 0.52 million output tokens</title></rect>
+<text x="548.0" y="103.9" text-anchor="middle" class="ct">9.0M</text>
+<text x="548.0" y="258" text-anchor="middle" class="ct">Nov</text>
+<rect x="652.0" y="202.3" width="72.0" height="35.7" fill="#8a4b9b" rx="2"><title>Claude: 2.52 million output tokens</title></rect>
+<rect x="652.0" y="104.9" width="72.0" height="97.4" fill="#2a7f7f" rx="2"><title>Qwen: 6.88 million output tokens</title></rect>
+<rect x="652.0" y="91.1" width="72.0" height="13.8" fill="#3568b8" rx="2"><title>Inkling: 0.97 million output tokens</title></rect>
+<rect x="652.0" y="77.7" width="72.0" height="13.4" fill="#b84e17" rx="2"><title>NemoChonk: 0.95 million output tokens</title></rect>
+<text x="688.0" y="70.7" text-anchor="middle" class="ct">11.3M</text>
+<text x="688.0" y="258" text-anchor="middle" class="ct">Dec</text>
+<rect x="35" y="282" width="12" height="12" fill="#c65d21" rx="2"/>
+<text x="53" y="292" class="cm">DeepSeek</text>
+<rect x="280" y="282" width="12" height="12" fill="#8a4b9b" rx="2"/>
+<text x="298" y="292" class="cm">Claude</text>
+<rect x="525" y="282" width="12" height="12" fill="#2a7f7f" rx="2"/>
+<text x="543" y="292" class="cm">Qwen</text>
+<rect x="35" y="307" width="12" height="12" fill="#3568b8" rx="2"/>
+<text x="53" y="317" class="cm">Inkling</text>
+<rect x="280" y="307" width="12" height="12" fill="#b84e17" rx="2"/>
+<text x="298" y="317" class="cm">NemoChonk</text>
+<rect x="525" y="307" width="12" height="12" fill="#7a8691" rx="2"/>
+<text x="543" y="317" class="cm">Other</text>
+</svg>
